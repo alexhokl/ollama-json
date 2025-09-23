@@ -29,7 +29,7 @@ func init() {
 	rootCmd.AddCommand(instructCmd)
 
 	flags := instructCmd.Flags()
-	flags.StringVarP(&instructOpts.modelName, "model", "m", "llama3.1:8b", "Model to use")
+	flags.StringVarP(&instructOpts.modelName, "model", "m", "gemma3n:e4b", "Model to use")
 	flags.StringVarP(&instructOpts.path, "file", "f", "", "Path to json structure file")
 	flags.StringVarP(&instructOpts.question, "question", "q", "", "Question to instruct")
 
