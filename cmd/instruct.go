@@ -33,8 +33,8 @@ func init() {
 	flags.StringVarP(&instructOpts.path, "file", "f", "", "Path to json structure file")
 	flags.StringVarP(&instructOpts.question, "question", "q", "", "Question to instruct")
 
-	instructCmd.MarkFlagRequired("file")
-	instructCmd.MarkFlagRequired("question")
+	_ = instructCmd.MarkFlagRequired("file")
+	_ = instructCmd.MarkFlagRequired("question")
 }
 
 func runInstruct(cmd *cobra.Command, args []string) error {
